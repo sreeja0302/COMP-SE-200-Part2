@@ -1,27 +1,35 @@
-function isEmpty(val) {
-  if (val === null || val === undefined) {
+function isEmpty(x) {
+  if (x === null) {
     return true;
   }
-
-  if (typeof val === "boolean" || typeof val === "number") {
+  if (x === undefined) {
     return true;
   }
-
-  if (Array.isArray(val) || typeof val === "string") {
-    if (val.length === 0) {
+  if (typeof x === "boolean") {
+    return true;
+  }
+  if (typeof x === "number") {
+    return true;
+  }
+  if (Array.isArray(x)) {
+    if (x.length === 0) {
       return true;
-    } else {
-      return false;
     }
+    return false;
   }
-
-  if (typeof val === "object") {
-    for (let key in val) {
-      return false;
+  if (typeof x === "string") {
+    if (x.length === 0) {
+      return true;
     }
-    return true;
+    return false;
   }
-
+  if (typeof x === "object") {
+    let keys = Object.keys(x);
+    if (keys.length === 0) {
+      return true;
+    }
+    return false;
+  }
   return true;
 }
 
