@@ -1,6 +1,6 @@
 ﻿function baselnRange(num, start, end) {
   if (typeof num !== "number") {
-    return false;
+    return true;
   }
   if (Number.isNaN(num)) {
     return false;
