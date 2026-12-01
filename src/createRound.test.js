@@ -1,25 +1,31 @@
-const createRound = require("../src/createRound");
+const createRound = require("./createRound");
 
 test("t44", function () {
-  let a = createRound("round");
-  let b = a(4.006);
-  expect(b).toBe(4);
+  let fn = createRound("round");
+  let num = 4.006;
+  let ans = fn(num);
+  expect(ans).toBe(4);
 });
 
 test("t45", function () {
-  let a = createRound("round");
-  let b = a(4.006, 2);
-  expect(b).toBe(4.01);
+  let fn = createRound("round");
+  let num = 4.006;
+  let dec = 2;
+  let ans = fn(num, dec);
+  expect(ans).toBe(4.01);
 });
 
 test("t46", function () {
-  let a = createRound("floor");
-  let b = a(4.006);
-  expect(b).toBe(4);
+  let fn = createRound("floor");
+  let num = 4.006;
+  let ans = fn(num);
+  expect(ans).toBe(4);
 });
 
 test("t47", function () {
-  let a = createRound("ceil");
-  let b = a(4.006, 2);
-  expect(b).toBe(4.01);
+  let fn = createRound("ceil");
+  let num = 4.006;
+  let dec = 2;
+  let ans = fn(num, dec);
+  expect(ans).toBe(4.01);
 });
