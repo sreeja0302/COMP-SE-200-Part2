@@ -1,0 +1,25 @@
+{
+  "name": "comp-se-200-part2",
+  "version": "1.0.0",
+  "description": "Software testing assignment (Part 2) with automated tests, coverage reporting, and GitHub Actions.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sreeja0302/COMP-SE-200-Part2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sreeja0302/COMP-SE-200-Part2/issues"
+  },
+  "homepage": "https://github.com/sreeja0302/COMP-SE-200-Part2#readme",
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-extended": "^7.0.0"
+  }
+}
