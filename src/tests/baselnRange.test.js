@@ -1,4 +1,4 @@
-﻿const baselnRange = require("./baselnRange");
+﻿const baselnRange = require("../baselnRange");
 
 test("t28", function () {
   let ans = baselnRange(3, 2, 4);

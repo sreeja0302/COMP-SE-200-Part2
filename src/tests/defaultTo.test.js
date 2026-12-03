@@ -1,4 +1,4 @@
-const defaultTo = require("./defaultTo");
+const defaultTo = require("../defaultTo");
 
 test("t48", function () {
   let x = 1;

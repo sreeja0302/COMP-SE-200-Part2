@@ -1,4 +1,4 @@
-const toNumber = require("../src/toNumber");
+const toNumber = require("../toNumber");
 
 test("t1", function () {
   let ans = toNumber(5);

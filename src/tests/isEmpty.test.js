@@ -1,4 +1,4 @@
-const isEmpty = require("./isEmpty");
+const isEmpty = require("../isEmpty");
 
 test("t38", function () {
   let r = isEmpty(null);
