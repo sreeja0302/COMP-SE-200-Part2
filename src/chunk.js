@@ -1,37 +1,23 @@
 function chunk(a, n) {
-  if (a == null) {
+  if (!a || a.length === 0) {
     return [];
   }
 
-  let len = a.length;
-  if (len == 0) {
+  let size = n === undefined ? 1 : n;
+  if (size < 1) {
     return [];
   }
 
-  let s = n;
-  if (s == undefined) {
-    s = 1;
-  }
-
-  if (s < 1) {
-    return [];
-  }
-
-  let ans = [];
-  let i = 0;
-
-  while (i < len) {
-    let temp = [];
-    let j = 0;
-    while (j < s && i < len) {
-      temp.push(a[i]);
-      i = i + 1;
-      j = j + 1;
+  let result = [];
+  for (let i = 0; i < a.length; i += size) {
+    let part = [];
+    for (let j = i; j < i + size && j < a.length; j++) {
+      part.push(a[j]);
     }
-    ans.push(temp);
+    result.push(part);
   }
 
-  return ans;
+  return result;
 }
 
 module.exports = chunk;
