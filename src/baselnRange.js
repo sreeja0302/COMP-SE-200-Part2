@@ -1,8 +1,5 @@
-function baselnRange(num, start, end) {
-  if (typeof num !== "number") {
-    return false;
-  }
-  if (Number.isNaN(num)) {
+﻿function baselnRange(num, start, end) {
+  if (typeof num !== "number" || Number.isNaN(num)) {
     return false;
   }
 
@@ -15,11 +12,7 @@ function baselnRange(num, start, end) {
     high = temp;
   }
 
-  if (num >= low && num < high) {
-    return true;
-  } else {
-    return false;
-  }
+  return num >= low && num < high;
 }
 
 module.exports = baselnRange;
