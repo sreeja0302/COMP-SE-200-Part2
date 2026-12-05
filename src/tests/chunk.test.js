@@ -1,26 +1,23 @@
 const chunk = require("../chunk");
 
-test("t1", function () {
-  let ans = chunk(["a", "b", "c", "d"], 2);
-  expect(ans).toEqual([["a", "b"], ["c", "d"]]);
+test("splits into pairs", function () {
+  const result = chunk(["a", "b", "c", "d"], 2);
+  expect(result).toEqual([["a", "b"], ["c", "d"]]);
 });
 
-test("t2", function () {
-  let ans = chunk(["a", "b", "c", "d"], 3);
-  expect(ans).toEqual([["a", "b", "c"], ["d"]]);
+test("remainder chunk", () => {
+  expect(chunk(["a", "b", "c", "d"], 3)).toEqual([["a", "b", "c"], ["d"]]);
 });
 
-test("t3", function () {
+test("default size", function () {
   let ans = chunk([1, 2, 3]);
   expect(ans).toEqual([[1], [2], [3]]);
 });
 
-test("t4", function () {
-  let ans = chunk([], 2);
-  expect(ans).toEqual([]);
+test("empty array", function () {
+  expect(chunk([], 2)).toEqual([]);
 });
 
-test("t5", function () {
-  let ans = chunk([1, 2, 3], 0);
-  expect(ans).toEqual([]);
+test("size zero", () => {
+  expect(chunk([1, 2, 3], 0)).toEqual([]);
 });
